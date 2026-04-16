@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "946431828935",
+    "firebase_url": "https://marketplaceapp-us-default-rtdb.firebaseio.com",
+    "project_id": "marketplaceapp-us",
+    "storage_bucket": "marketplaceapp-us.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:946431828935:android:3a53e919b1859865486fe2",
+        "android_client_info": {
+          "package_name": "com.example.marketplaceapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "946431828935-mdtm482kt5t397ib4ltuuvms6lt56nv8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.marketplaceapp",
+            "certificate_hash": "c6fa287705bbfccb121e4915b78355a987ab6755"
+          }
+        },
+        {
+          "client_id": "946431828935-1g4pq3s4qaaqnh1pslojb0mljpvol4pl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAO0U9X3R-5Ex1MfRXmeK9-RzjnxVAyS8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "946431828935-1g4pq3s4qaaqnh1pslojb0mljpvol4pl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
